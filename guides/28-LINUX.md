@@ -1,7 +1,7 @@
 # Revive Any Old Laptop — Ventoy Multi-ISO Guide
 
 > Live-test Linux Mint, Pop!_OS, and Fedora from ONE USB stick in 10 minutes  
-> **Video Keyword:** `LINUX` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/28-LINUX.pdf)**
+> **Video Keyword:** `LINUX` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/28-LINUX.pdf)**
 
 ---
 

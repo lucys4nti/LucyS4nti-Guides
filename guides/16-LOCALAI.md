@@ -1,7 +1,7 @@
 # Local LLM Runners — Hardware & Setup Field Guide
 
 > Run private coding and chat LLMs offline with Ollama, llama.cpp, and LM Studio  
-> **Video Keyword:** `LOCALAI` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/16-LOCALAI.pdf)**
+> **Video Keyword:** `LOCALAI` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/16-LOCALAI.pdf)**
 
 ---
 

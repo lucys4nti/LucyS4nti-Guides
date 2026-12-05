@@ -1,7 +1,7 @@
 # Pro System Diagnostics & Malware Hunt Guide
 
 > Replace basic Task Manager with btop, Process Explorer (VirusTotal), and Autoruns  
-> **Video Keyword:** `MONITOR` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/26-MONITOR.pdf)**
+> **Video Keyword:** `MONITOR` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/26-MONITOR.pdf)**
 
 ---
 

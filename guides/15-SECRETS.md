@@ -1,7 +1,7 @@
 # DevSecOps Guide: Stop API Key Leaks on GitHub
 
 > Block leaked AWS, OpenAI, and Stripe keys BEFORE git push with Gitleaks & TruffleHog  
-> **Video Keyword:** `SECRETS` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/15-SECRETS.pdf)**
+> **Video Keyword:** `SECRETS` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/15-SECRETS.pdf)**
 
 ---
 

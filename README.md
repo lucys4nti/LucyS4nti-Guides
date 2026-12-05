@@ -2,7 +2,7 @@
 
 Every tool, GitHub repository, command cheat sheet, and **2-page PDF Field Guide** featured on **[@LucyS4nti](https://www.youtube.com/@LucyS4nti)** YouTube Shorts — organized by **comment keyword** and 100% free.
 
-- **Searchable Web Portal (GitHub Pages):** `https://dawiddym-cyber.github.io/LucyS4nti-Guides/` *(enable Pages from `/docs`)*
+- **Searchable Web Portal (GitHub Pages):** `https://lucys4nti.github.io/LucyS4nti-Guides/` *(enable Pages from `/docs`)*
 - **Machine-Readable Index for Automation (n8n / bots):** [`INDEX.json`](INDEX.json)
 
 ---
@@ -48,7 +48,7 @@ Every tool, GitHub repository, command cheat sheet, and **2-page PDF Field Guide
 ## Automated Sharing Setup (For Creators / n8n / Bots)
 [`INDEX.json`](INDEX.json) maps every comment keyword (`HARNESS`, `OSINT`, `DOCKER`, etc.) to:
 - Direct PDF & Markdown URLs on GitHub
-- Direct GitHub Pages anchor URL (`https://dawiddym-cyber.github.io/LucyS4nti-Guides/#KEYWORD`)
+- Direct GitHub Pages anchor URL (`https://lucys4nti.github.io/LucyS4nti-Guides/#KEYWORD`)
 - Pre-written short reply text ready for YouTube comments or n8n workflows
 
 ## Responsible Use

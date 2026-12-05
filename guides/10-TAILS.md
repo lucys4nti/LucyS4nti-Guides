@@ -1,7 +1,7 @@
 # Tails OS Bootable Privacy USB Field Guide
 
 > Carry an amnesic, Tor-routed Linux desktop on a $10 USB stick  
-> **Video Keyword:** `TAILS` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/10-TAILS.pdf)**
+> **Video Keyword:** `TAILS` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/10-TAILS.pdf)**
 
 ---
 

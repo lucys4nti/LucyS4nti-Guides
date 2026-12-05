@@ -1,7 +1,7 @@
 # Terminal AI Coding Agents — Comparison Guide
 
 > Claude Code vs OpenCode vs Aider — workflows, pricing control, and repo safety  
-> **Video Keyword:** `CODECLI` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/24-CODECLI.pdf)**
+> **Video Keyword:** `CODECLI` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/24-CODECLI.pdf)**
 
 ---
 

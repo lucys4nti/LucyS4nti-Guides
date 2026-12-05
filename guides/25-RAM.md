@@ -1,7 +1,7 @@
 # Dual-Channel RAM & XMP/EXPO Tuning Guide
 
 > Stop losing up to 50% memory bandwidth from single-stick layouts and default JEDEC speeds  
-> **Video Keyword:** `RAM` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/25-RAM.pdf)**
+> **Video Keyword:** `RAM` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/25-RAM.pdf)**
 
 ---
 

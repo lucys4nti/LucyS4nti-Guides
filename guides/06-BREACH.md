@@ -1,7 +1,7 @@
 # Breach Audit & Email Alias Isolation Kit
 
 > Discover exposed credentials and stop credential stuffing across accounts  
-> **Video Keyword:** `BREACH` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/06-BREACH.pdf)**
+> **Video Keyword:** `BREACH` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/06-BREACH.pdf)**
 
 ---
 

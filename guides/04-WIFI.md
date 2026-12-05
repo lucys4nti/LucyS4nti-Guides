@@ -1,7 +1,7 @@
 # Public Wi-Fi & WireGuard Travel Lockdown
 
 > Defeat Evil Twin hotspots, ARP spoofing, and plain DNS snooping on the road  
-> **Video Keyword:** `WIFI` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/04-WIFI.pdf)**
+> **Video Keyword:** `WIFI` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/04-WIFI.pdf)**
 
 ---
 

@@ -1,7 +1,7 @@
 # Self-Hosted Google & Notion Alternatives
 
 > Take back control of photos (Immich), cloud drive (Nextcloud), and team docs (Outline)  
-> **Video Keyword:** `SELFHOST` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/20-SELFHOST.pdf)**
+> **Video Keyword:** `SELFHOST` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/20-SELFHOST.pdf)**
 
 ---
 

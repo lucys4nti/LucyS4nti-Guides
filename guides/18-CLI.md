@@ -1,7 +1,7 @@
 # Modern Rust CLI Stack (5x Terminal Speed)
 
 > Upgrade cd, grep, and history search with zoxide, ripgrep, and fzf  
-> **Video Keyword:** `CLI` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/18-CLI.pdf)**
+> **Video Keyword:** `CLI` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/18-CLI.pdf)**
 
 ---
 

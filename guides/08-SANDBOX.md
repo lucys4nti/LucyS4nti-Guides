@@ -1,7 +1,7 @@
 # Malware Sandbox Inspection Field Guide
 
 > Detonate suspicious files, macros, and links safely in cloud VMs before opening locally  
-> **Video Keyword:** `SANDBOX` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/08-SANDBOX.pdf)**
+> **Video Keyword:** `SANDBOX` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/08-SANDBOX.pdf)**
 
 ---
 

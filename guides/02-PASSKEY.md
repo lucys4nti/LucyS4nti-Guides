@@ -1,7 +1,7 @@
 # Account Lockdown Playbook (Ditch SMS 2FA)
 
 > Eliminate SIM-swapping risk with TOTP apps, FIDO2 Passkeys, and carrier locks  
-> **Video Keyword:** `PASSKEY` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/02-PASSKEY.pdf)**
+> **Video Keyword:** `PASSKEY` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/02-PASSKEY.pdf)**
 
 ---
 

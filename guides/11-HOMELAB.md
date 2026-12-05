@@ -1,7 +1,7 @@
 # Top 3 Self-Hosted Homelab Security Tools
 
 > Layer DNS blocking (Pi-hole), crowd-sourced IPS (CrowdSec), and SIEM/XDR (Wazuh)  
-> **Video Keyword:** `HOMELAB` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/11-HOMELAB.pdf)**
+> **Video Keyword:** `HOMELAB` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/11-HOMELAB.pdf)**
 
 ---
 

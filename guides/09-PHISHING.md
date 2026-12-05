@@ -1,7 +1,7 @@
 # Homograph & Lookalike Phishing Defense
 
 > How Unicode Punycode tricks human eyes — and why Passkeys make it obsolete  
-> **Video Keyword:** `PHISHING` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/09-PHISHING.pdf)**
+> **Video Keyword:** `PHISHING` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/09-PHISHING.pdf)**
 
 ---
 

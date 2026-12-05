@@ -1,7 +1,7 @@
 # Day-1 Docker Homelab Stack (Compose Ready)
 
 > Manage stacks (Portainer), automate HTTPS (Caddy), and get instant outage alerts (Uptime Kuma)  
-> **Video Keyword:** `DOCKER` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/22-DOCKER.pdf)**
+> **Video Keyword:** `DOCKER` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/22-DOCKER.pdf)**
 
 ---
 

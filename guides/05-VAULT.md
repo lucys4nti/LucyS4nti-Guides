@@ -1,7 +1,7 @@
 # Zero-Knowledge Password Vaults & Vaultwarden
 
 > Migrate off browser password managers into Bitwarden, KeePassXC, or Vaultwarden  
-> **Video Keyword:** `VAULT` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/05-VAULT.pdf)**
+> **Video Keyword:** `VAULT` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/05-VAULT.pdf)**
 
 ---
 

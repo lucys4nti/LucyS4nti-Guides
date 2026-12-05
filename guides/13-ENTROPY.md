@@ -1,7 +1,7 @@
 # Password Entropy & Diceware Math Guide
 
 > Why 8-character 'complex' passwords crack quickly — and how 5 random words scale exponentially  
-> **Video Keyword:** `ENTROPY` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/13-ENTROPY.pdf)**
+> **Video Keyword:** `ENTROPY` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/13-ENTROPY.pdf)**
 
 ---
 

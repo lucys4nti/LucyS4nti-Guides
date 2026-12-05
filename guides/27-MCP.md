@@ -1,7 +1,7 @@
 # MCP (Model Context Protocol) — Builder Field Guide
 
 > Connect AI clients to local files, Postgres, and GitHub with one open standard  
-> **Video Keyword:** `MCP` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/27-MCP.pdf)**
+> **Video Keyword:** `MCP` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/27-MCP.pdf)**
 
 ---
 

@@ -1,7 +1,7 @@
 # Top 3 Free OSINT Tools — Self-Audit Field Guide
 
 > Audit your own public digital footprint using ethical open-source intelligence  
-> **Video Keyword:** `OSINT` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/01-OSINT.pdf)**
+> **Video Keyword:** `OSINT` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/01-OSINT.pdf)**
 
 ---
 

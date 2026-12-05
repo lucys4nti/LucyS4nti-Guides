@@ -1,7 +1,7 @@
 # Minimalist Browser Hardening Guide
 
 > Block malvertising, isolate site cookies, and shrink browser fingerprint bloat  
-> **Video Keyword:** `PRIVACY` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/14-PRIVACY.pdf)**
+> **Video Keyword:** `PRIVACY` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/14-PRIVACY.pdf)**
 
 ---
 

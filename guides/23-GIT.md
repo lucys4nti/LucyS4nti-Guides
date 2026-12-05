@@ -1,7 +1,7 @@
 # Visual Git Internals — Plumbing Field Guide
 
 > How Blobs, Trees, Commits, and 41-byte branch pointers actually work inside .git  
-> **Video Keyword:** `GIT` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/23-GIT.pdf)**
+> **Video Keyword:** `GIT` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/23-GIT.pdf)**
 
 ---
 

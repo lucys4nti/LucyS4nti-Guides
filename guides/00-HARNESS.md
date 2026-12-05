@@ -1,7 +1,7 @@
 # Top 3 Open-Source LLM Harnesses — Field Guide
 
 > Why Agent = LLM + Harness (and how to pick, install, and benchmark the top 3 open-source runtimes)  
-> **Video Keyword:** `HARNESS` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/00-HARNESS.pdf)**
+> **Video Keyword:** `HARNESS` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/00-HARNESS.pdf)**
 
 ---
 

@@ -1,7 +1,7 @@
 # HTTP/3 & QUIC — System Design Field Guide
 
 > How moving transport from TCP to UDP eliminated head-of-line blocking and mobile stalls  
-> **Video Keyword:** `QUIC` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/21-QUIC.pdf)**
+> **Video Keyword:** `QUIC` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/21-QUIC.pdf)**
 
 ---
 

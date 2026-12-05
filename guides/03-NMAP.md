@@ -1,7 +1,7 @@
 # Home-Lab Port Scanning & Firewall Audit
 
 > Fast 65,535-port discovery with RustScan piped cleanly into Nmap NSE scripts  
-> **Video Keyword:** `NMAP` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/03-NMAP.pdf)**
+> **Video Keyword:** `NMAP` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/03-NMAP.pdf)**
 
 ---
 

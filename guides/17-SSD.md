@@ -1,7 +1,7 @@
 # NVMe SSD Speed & Health Playbook
 
 > Why drives stall past 85% full (SLC cache exhaustion) and how to keep full NVMe performance  
-> **Video Keyword:** `SSD` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/17-SSD.pdf)**
+> **Video Keyword:** `SSD` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/17-SSD.pdf)**
 
 ---
 

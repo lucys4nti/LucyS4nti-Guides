@@ -1,7 +1,7 @@
 # Safe Device Resale & Secure Wipe Playbook
 
 > Why deleting files leaves recoverable blocks — and how full-disk encryption prevents leaks  
-> **Video Keyword:** `WIPE` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/07-WIPE.pdf)**
+> **Video Keyword:** `WIPE` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/07-WIPE.pdf)**
 
 ---
 

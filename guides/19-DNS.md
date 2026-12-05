@@ -1,7 +1,7 @@
 # Encrypted DNS (DoH/DoT) & Speed Field Guide
 
 > Stop ISP DNS logging and block malware domains with Quad9 (9.9.9.9) & Cloudflare (1.1.1.1)  
-> **Video Keyword:** `DNS` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/19-DNS.pdf)**
+> **Video Keyword:** `DNS` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/19-DNS.pdf)**
 
 ---
 

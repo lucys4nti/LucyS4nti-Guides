@@ -1,7 +1,7 @@
 # EXIF Metadata Stripping & Photo Privacy Guide
 
 > Inspect and wipe hidden GPS coordinates, timestamps, and camera serials with ExifTool  
-> **Video Keyword:** `EXIF` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/12-EXIF.pdf)**
+> **Video Keyword:** `EXIF` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/12-EXIF.pdf)**
 
 ---
 

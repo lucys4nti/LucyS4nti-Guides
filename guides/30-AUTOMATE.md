@@ -1,7 +1,7 @@
 # Top 3 Self-Hosted Automation Platforms
 
 > Replace expensive Zapier per-task bills with n8n, Windmill, and Activepieces  
-> **Video Keyword:** `AUTOMATE` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/30-AUTOMATE.pdf)**
+> **Video Keyword:** `AUTOMATE` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/30-AUTOMATE.pdf)**
 
 ---
 

@@ -1,7 +1,7 @@
 # WebAssembly (Wasm) — Architecture & Demo Guide
 
 > How C++, Rust, FFmpeg, and DuckDB execute near-natively inside sandboxed browser tabs  
-> **Video Keyword:** `WASM` · **[Download 2-Page PDF Field Guide](https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/29-WASM.pdf)**
+> **Video Keyword:** `WASM` · **[Download 2-Page PDF Field Guide](https://github.com/lucys4nti/LucyS4nti-Guides/raw/main/pdfs/29-WASM.pdf)**
 
 ---
 
