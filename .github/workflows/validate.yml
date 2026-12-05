@@ -1,0 +1,24 @@
+name: Validate Field Guides Index
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify every INDEX.json entry has PDF and Markdown
+        run: |
+          python3 - <<'EOF'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("INDEX.json").read_text(encoding="utf-8"))
+          assert len(data) > 0, "INDEX.json is empty"
+          for item in data:
+              assert Path(item["pdf_path"]).is_file(), f"Missing {item['pdf_path']}"
+              assert Path(item["guide_path"]).is_file(), f"Missing {item['guide_path']}"
+          print(f"Verified {len(data)} guides and PDFs cleanly.")
+          EOF

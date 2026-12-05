@@ -1,0 +1,852 @@
+[
+  {
+    "num": "00",
+    "keyword": "HARNESS",
+    "category": "tech",
+    "title": "Top 3 Open-Source LLM Harnesses — Field Guide",
+    "subtitle": "Why Agent = LLM + Harness (and how to pick, install, and benchmark the top 3 open-source runtimes)",
+    "pdf_path": "pdfs/00-HARNESS.pdf",
+    "guide_path": "guides/00-HARNESS.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/00-HARNESS.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/00-HARNESS.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#HARNESS",
+    "links": [
+      {
+        "name": "Oh My Pi (#1 Minimalist)",
+        "url": "https://github.com/can1357/oh-my-pi",
+        "desc": "Terminal-first harness with hash-anchored line edits, AST rewriting, and LSP diagnostics"
+      },
+      {
+        "name": "OpenCode (#2 Multi-Model)",
+        "url": "https://github.com/anomalyco/opencode",
+        "desc": "Open-source terminal coding agent supporting cloud APIs and local LLMs"
+      },
+      {
+        "name": "Hermes Agent (#3 Memory)",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "desc": "Self-evolving autonomous agent built for persistent VPS/server tasks"
+      }
+    ],
+    "auto_reply": "Here are the 3 open-source LLM harnesses from the video: #1 Oh My Pi (github.com/can1357/oh-my-pi), #2 OpenCode (github.com/anomalyco/opencode), #3 Hermes Agent (github.com/NousResearch/hermes-agent). Full 2-page setup guide attached! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/00-HARNESS.pdf (or search #HARNESS at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#HARNESS)"
+  },
+  {
+    "num": "01",
+    "keyword": "OSINT",
+    "category": "cyber",
+    "title": "Top 3 Free OSINT Tools — Self-Audit Field Guide",
+    "subtitle": "Audit your own public digital footprint using ethical open-source intelligence",
+    "pdf_path": "pdfs/01-OSINT.pdf",
+    "guide_path": "guides/01-OSINT.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/01-OSINT.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/01-OSINT.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#OSINT",
+    "links": [
+      {
+        "name": "Sherlock",
+        "url": "https://github.com/sherlock-project/sherlock",
+        "desc": "Find public social profiles matching a username across 400+ sites"
+      },
+      {
+        "name": "SpiderFoot",
+        "url": "https://github.com/smicallef/spiderfoot",
+        "desc": "Automated recon across domains, IPs, emails, and public leaks"
+      },
+      {
+        "name": "Shodan",
+        "url": "https://www.shodan.io",
+        "desc": "Search engine for internet-facing servers, open ports, and service banners"
+      }
+    ],
+    "auto_reply": "Here are the 3 free OSINT tools: Sherlock (github.com/sherlock-project/sherlock), SpiderFoot (github.com/smicallef/spiderfoot), and Shodan (shodan.io). Only scan accounts/IPs you own or have permission to audit! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/01-OSINT.pdf (or search #OSINT at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#OSINT)"
+  },
+  {
+    "num": "02",
+    "keyword": "PASSKEY",
+    "category": "cyber",
+    "title": "Account Lockdown Playbook (Ditch SMS 2FA)",
+    "subtitle": "Eliminate SIM-swapping risk with TOTP apps, FIDO2 Passkeys, and carrier locks",
+    "pdf_path": "pdfs/02-PASSKEY.pdf",
+    "guide_path": "guides/02-PASSKEY.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/02-PASSKEY.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/02-PASSKEY.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#PASSKEY",
+    "links": [
+      {
+        "name": "Ente Auth (Open-Source TOTP)",
+        "url": "https://ente.io/auth/",
+        "desc": "End-to-end encrypted 2FA app with offline export & desktop/mobile sync"
+      },
+      {
+        "name": "Bitwarden (Passwords + Passkeys)",
+        "url": "https://bitwarden.com",
+        "desc": "Open-source password & passkey manager"
+      },
+      {
+        "name": "Passkeys Directory",
+        "url": "https://passkeys.directory",
+        "desc": "Check which major services support passwordless FIDO2 passkeys"
+      }
+    ],
+    "auto_reply": "Quick 3-step lockdown: 1) Switch SMS 2FA to Ente Auth (ente.io/auth) or Bitwarden TOTP, 2) Add a Passkey / YubiKey on primary email & bank, 3) Set a carrier port-out PIN. | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/02-PASSKEY.pdf (or search #PASSKEY at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#PASSKEY)"
+  },
+  {
+    "num": "03",
+    "keyword": "NMAP",
+    "category": "cyber",
+    "title": "Home-Lab Port Scanning & Firewall Audit",
+    "subtitle": "Fast 65,535-port discovery with RustScan piped cleanly into Nmap NSE scripts",
+    "pdf_path": "pdfs/03-NMAP.pdf",
+    "guide_path": "guides/03-NMAP.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/03-NMAP.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/03-NMAP.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#NMAP",
+    "links": [
+      {
+        "name": "RustScan",
+        "url": "https://github.com/bee-san/RustScan",
+        "desc": "The Modern Port Scanner: sweeps 65,535 ports fast and invokes Nmap"
+      },
+      {
+        "name": "Nmap Official",
+        "url": "https://nmap.org",
+        "desc": "Industry-standard network mapper & NSE vulnerability script framework"
+      }
+    ],
+    "auto_reply": "Here is the RustScan + Nmap combo: github.com/bee-san/RustScan and nmap.org. Run `rustscan -a YOUR_SERVER_IP -- -sV` on your own homelab to spot unintended open ports! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/03-NMAP.pdf (or search #NMAP at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#NMAP)"
+  },
+  {
+    "num": "04",
+    "keyword": "WIFI",
+    "category": "cyber",
+    "title": "Public Wi-Fi & WireGuard Travel Lockdown",
+    "subtitle": "Defeat Evil Twin hotspots, ARP spoofing, and plain DNS snooping on the road",
+    "pdf_path": "pdfs/04-WIFI.pdf",
+    "guide_path": "guides/04-WIFI.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/04-WIFI.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/04-WIFI.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#WIFI",
+    "links": [
+      {
+        "name": "WireGuard Official",
+        "url": "https://www.wireguard.com",
+        "desc": "Modern, lightweight, audited VPN protocol with tiny codebase"
+      },
+      {
+        "name": "wg-easy (Docker WireGuard UI)",
+        "url": "https://github.com/wg-easy/wg-easy",
+        "desc": "Deploy a personal WireGuard server + QR code client manager in 2 minutes"
+      }
+    ],
+    "auto_reply": "Public Wi-Fi fix: turn on Browser HTTPS-Only mode, enable DoH DNS (1.1.1.1 or 9.9.9.9), and tunnel traffic via WireGuard (github.com/wg-easy/wg-easy for 1-command self-host). | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/04-WIFI.pdf (or search #WIFI at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#WIFI)"
+  },
+  {
+    "num": "05",
+    "keyword": "VAULT",
+    "category": "cyber",
+    "title": "Zero-Knowledge Password Vaults & Vaultwarden",
+    "subtitle": "Migrate off browser password managers into Bitwarden, KeePassXC, or Vaultwarden",
+    "pdf_path": "pdfs/05-VAULT.pdf",
+    "guide_path": "guides/05-VAULT.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/05-VAULT.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/05-VAULT.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#VAULT",
+    "links": [
+      {
+        "name": "Bitwarden Clients",
+        "url": "https://github.com/bitwarden/clients",
+        "desc": "Audited open-source password & passkey manager"
+      },
+      {
+        "name": "KeePassXC",
+        "url": "https://github.com/keepassxreboot/keepassxc",
+        "desc": "Local cross-platform encrypted KDBX password database"
+      },
+      {
+        "name": "Vaultwarden",
+        "url": "https://github.com/dani-garcia/vaultwarden",
+        "desc": "Lightweight Rust server implementing the Bitwarden API"
+      }
+    ],
+    "auto_reply": "The 3 vaults: Bitwarden (bitwarden.com), KeePassXC (github.com/keepassxreboot/keepassxc), and self-hosted Vaultwarden (github.com/dani-garcia/vaultwarden). | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/05-VAULT.pdf (or search #VAULT at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#VAULT)"
+  },
+  {
+    "num": "06",
+    "keyword": "BREACH",
+    "category": "cyber",
+    "title": "Breach Audit & Email Alias Isolation Kit",
+    "subtitle": "Discover exposed credentials and stop credential stuffing across accounts",
+    "pdf_path": "pdfs/06-BREACH.pdf",
+    "guide_path": "guides/06-BREACH.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/06-BREACH.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/06-BREACH.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#BREACH",
+    "links": [
+      {
+        "name": "Have I Been Pwned",
+        "url": "https://haveibeenpwned.com",
+        "desc": "Verify if your email or domain appeared in known public data breaches"
+      },
+      {
+        "name": "SimpleLogin",
+        "url": "https://github.com/simple-login/app",
+        "desc": "Open-source email alias service integrated with Proton"
+      }
+    ],
+    "auto_reply": "Check leaks at haveibeenpwned.com and use SimpleLogin (simplelogin.io) or DuckDuckGo Email Protection so every site gets a unique email alias. | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/06-BREACH.pdf (or search #BREACH at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#BREACH)"
+  },
+  {
+    "num": "07",
+    "keyword": "WIPE",
+    "category": "cyber",
+    "title": "Safe Device Resale & Secure Wipe Playbook",
+    "subtitle": "Why deleting files leaves recoverable blocks — and how full-disk encryption prevents leaks",
+    "pdf_path": "pdfs/07-WIPE.pdf",
+    "guide_path": "guides/07-WIPE.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/07-WIPE.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/07-WIPE.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#WIPE",
+    "links": [
+      {
+        "name": "BleachBit",
+        "url": "https://github.com/bleachbit/bleachbit",
+        "desc": "Open-source disk space cleaner & free-space wiper"
+      },
+      {
+        "name": "VeraCrypt",
+        "url": "https://github.com/veracrypt/VeraCrypt",
+        "desc": "Open-source full-disk & encrypted container utility"
+      }
+    ],
+    "auto_reply": "Resale checklist: 1) Enable BitLocker / FileVault / LUKS from day 1, 2) Use BleachBit (bleachbit.org) for temp cleanup, 3) Run full OS reset + overwrite/crypto-erase before selling! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/07-WIPE.pdf (or search #WIPE at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#WIPE)"
+  },
+  {
+    "num": "08",
+    "keyword": "SANDBOX",
+    "category": "cyber",
+    "title": "Malware Sandbox Inspection Field Guide",
+    "subtitle": "Detonate suspicious files, macros, and links safely in cloud VMs before opening locally",
+    "pdf_path": "pdfs/08-SANDBOX.pdf",
+    "guide_path": "guides/08-SANDBOX.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/08-SANDBOX.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/08-SANDBOX.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#SANDBOX",
+    "links": [
+      {
+        "name": "VirusTotal",
+        "url": "https://www.virustotal.com",
+        "desc": "Multi-engine static scan across 70+ AV scanners & URL reputation"
+      },
+      {
+        "name": "Any.Run",
+        "url": "https://app.any.run",
+        "desc": "Interactive live browser VM to observe process trees & C2 beacons"
+      },
+      {
+        "name": "Hybrid Analysis",
+        "url": "https://www.hybrid-analysis.com",
+        "desc": "Automated VM behavioral report powered by Falcon Sandbox"
+      }
+    ],
+    "auto_reply": "The 3 free sandboxes: VirusTotal (virustotal.com), Hybrid Analysis (hybrid-analysis.com), and Any.Run (app.any.run). Never upload confidential company documents to public sandboxes! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/08-SANDBOX.pdf (or search #SANDBOX at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#SANDBOX)"
+  },
+  {
+    "num": "09",
+    "keyword": "PHISHING",
+    "category": "cyber",
+    "title": "Homograph & Lookalike Phishing Defense",
+    "subtitle": "How Unicode Punycode tricks human eyes — and why Passkeys make it obsolete",
+    "pdf_path": "pdfs/09-PHISHING.pdf",
+    "guide_path": "guides/09-PHISHING.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/09-PHISHING.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/09-PHISHING.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#PHISHING",
+    "links": [
+      {
+        "name": "PhishTank",
+        "url": "https://phishtank.org",
+        "desc": "Community-verified database to report and check phishing URLs"
+      },
+      {
+        "name": "Mozilla IDN Display Algorithm",
+        "url": "https://wiki.mozilla.org/IDN_Display_Algorithm",
+        "desc": "How browsers detect mixed-script homographs and render xn-- Punycode"
+      }
+    ],
+    "auto_reply": "Homograph defense: watch for 'xn--' Punycode in URLs, never log in via email links (bookmark or type the domain), and use Passkeys/Password Managers (autofill refuses fake domains). | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/09-PHISHING.pdf (or search #PHISHING at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#PHISHING)"
+  },
+  {
+    "num": "10",
+    "keyword": "TAILS",
+    "category": "cyber",
+    "title": "Tails OS Bootable Privacy USB Field Guide",
+    "subtitle": "Carry an amnesic, Tor-routed Linux desktop on a $10 USB stick",
+    "pdf_path": "pdfs/10-TAILS.pdf",
+    "guide_path": "guides/10-TAILS.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/10-TAILS.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/10-TAILS.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#TAILS",
+    "links": [
+      {
+        "name": "Tails OS Official",
+        "url": "https://tails.net",
+        "desc": "Amnesic incognito live operating system routing all traffic through Tor"
+      },
+      {
+        "name": "OnionShare",
+        "url": "https://github.com/onionshare/onionshare",
+        "desc": "Share files and host temporary dropboxes over Tor (built into Tails)"
+      }
+    ],
+    "auto_reply": "Official Tails OS guide & PGP-verified downloads are at tails.net. Use balenaEtcher or Raspberry Pi Imager to flash it onto an 8GB+ USB stick! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/10-TAILS.pdf (or search #TAILS at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#TAILS)"
+  },
+  {
+    "num": "11",
+    "keyword": "HOMELAB",
+    "category": "cyber",
+    "title": "Top 3 Self-Hosted Homelab Security Tools",
+    "subtitle": "Layer DNS blocking (Pi-hole), crowd-sourced IPS (CrowdSec), and SIEM/XDR (Wazuh)",
+    "pdf_path": "pdfs/11-HOMELAB.pdf",
+    "guide_path": "guides/11-HOMELAB.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/11-HOMELAB.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/11-HOMELAB.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#HOMELAB",
+    "links": [
+      {
+        "name": "Pi-hole",
+        "url": "https://github.com/pi-hole/pi-hole",
+        "desc": "Network-wide DNS sinkhole for every device on your LAN"
+      },
+      {
+        "name": "CrowdSec",
+        "url": "https://github.com/crowdsecurity/crowdsec",
+        "desc": "Modern collaborative intrusion prevention replacing basic Fail2Ban"
+      },
+      {
+        "name": "Wazuh",
+        "url": "https://github.com/wazuh/wazuh",
+        "desc": "Open-source SIEM, log analyzer, and endpoint CVE/integrity monitor"
+      }
+    ],
+    "auto_reply": "Homelab defense trio: Pi-hole (github.com/pi-hole/pi-hole), CrowdSec (github.com/crowdsecurity/crowdsec), and Wazuh (github.com/wazuh/wazuh). | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/11-HOMELAB.pdf (or search #HOMELAB at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#HOMELAB)"
+  },
+  {
+    "num": "12",
+    "keyword": "EXIF",
+    "category": "cyber",
+    "title": "EXIF Metadata Stripping & Photo Privacy Guide",
+    "subtitle": "Inspect and wipe hidden GPS coordinates, timestamps, and camera serials with ExifTool",
+    "pdf_path": "pdfs/12-EXIF.pdf",
+    "guide_path": "guides/12-EXIF.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/12-EXIF.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/12-EXIF.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#EXIF",
+    "links": [
+      {
+        "name": "ExifTool Official",
+        "url": "https://exiftool.org",
+        "desc": "Standard CLI tool to inspect, edit, and strip file metadata"
+      },
+      {
+        "name": "MAT2 (Metadata Anonymisation Toolkit)",
+        "url": "https://0xacab.org/jvoisin/mat2",
+        "desc": "Open-source metadata cleaner for photos, PDFs, Office docs & audio"
+      }
+    ],
+    "auto_reply": "Download ExifTool free at exiftool.org and run `exiftool -all= photo.jpg` to strip GPS & camera tags cleanly. Signal also strips EXIF automatically! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/12-EXIF.pdf (or search #EXIF at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#EXIF)"
+  },
+  {
+    "num": "13",
+    "keyword": "ENTROPY",
+    "category": "cyber",
+    "title": "Password Entropy & Diceware Math Guide",
+    "subtitle": "Why 8-character 'complex' passwords crack quickly — and how 5 random words scale exponentially",
+    "pdf_path": "pdfs/13-ENTROPY.pdf",
+    "guide_path": "guides/13-ENTROPY.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/13-ENTROPY.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/13-ENTROPY.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#ENTROPY",
+    "links": [
+      {
+        "name": "EFF Diceware Wordlists",
+        "url": "https://www.eff.org/dice",
+        "desc": "Official EFF 7,776-word list crafted to avoid obscure or confusing words"
+      },
+      {
+        "name": "Bitwarden Passphrase Generator",
+        "url": "https://bitwarden.com/password-generator/",
+        "desc": "Generate true CSPRNG passphrases and random passwords in one click"
+      }
+    ],
+    "auto_reply": "Use EFF's Diceware wordlist (eff.org/dice) for 4-5 random-word master passphrases, and let Bitwarden/KeePassXC generate 20-char random passwords everywhere else! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/13-ENTROPY.pdf (or search #ENTROPY at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#ENTROPY)"
+  },
+  {
+    "num": "14",
+    "keyword": "PRIVACY",
+    "category": "cyber",
+    "title": "Minimalist Browser Hardening Guide",
+    "subtitle": "Block malvertising, isolate site cookies, and shrink browser fingerprint bloat",
+    "pdf_path": "pdfs/14-PRIVACY.pdf",
+    "guide_path": "guides/14-PRIVACY.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/14-PRIVACY.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/14-PRIVACY.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#PRIVACY",
+    "links": [
+      {
+        "name": "uBlock Origin",
+        "url": "https://github.com/gorhill/uBlock",
+        "desc": "Gold-standard lightweight, audited content & script blocker"
+      },
+      {
+        "name": "Firefox Multi-Account Containers",
+        "url": "https://github.com/mozilla/multi-account-containers",
+        "desc": "Official Mozilla extension isolating cookies per container tab"
+      },
+      {
+        "name": "Privacy Badger",
+        "url": "https://github.com/EFForg/privacybadger",
+        "desc": "EFF's open-source tracker blocker"
+      }
+    ],
+    "auto_reply": "Clean browser trio: uBlock Origin (github.com/gorhill/uBlock), Firefox Multi-Account Containers (github.com/mozilla/multi-account-containers), and Privacy Badger (github.com/EFForg/privacybadger). | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/14-PRIVACY.pdf (or search #PRIVACY at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#PRIVACY)"
+  },
+  {
+    "num": "15",
+    "keyword": "SECRETS",
+    "category": "cyber",
+    "title": "DevSecOps Guide: Stop API Key Leaks on GitHub",
+    "subtitle": "Block leaked AWS, OpenAI, and Stripe keys BEFORE git push with Gitleaks & TruffleHog",
+    "pdf_path": "pdfs/15-SECRETS.pdf",
+    "guide_path": "guides/15-SECRETS.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/15-SECRETS.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/15-SECRETS.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#SECRETS",
+    "links": [
+      {
+        "name": "Gitleaks",
+        "url": "https://github.com/gitleaks/gitleaks",
+        "desc": "Fast SAST secret scanner for git commits, history, and pre-commit hooks"
+      },
+      {
+        "name": "TruffleHog",
+        "url": "https://github.com/trufflesecurity/trufflehog",
+        "desc": "Find and verify leaked credentials across git repos, S3, and filesystems"
+      }
+    ],
+    "auto_reply": "Use Gitleaks (github.com/gitleaks/gitleaks) or TruffleHog (github.com/trufflesecurity/trufflehog) as a pre-commit hook! Full config & recovery playbook attached. | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/15-SECRETS.pdf (or search #SECRETS at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#SECRETS)"
+  },
+  {
+    "num": "16",
+    "keyword": "LOCALAI",
+    "category": "tech",
+    "title": "Local LLM Runners — Hardware & Setup Field Guide",
+    "subtitle": "Run private coding and chat LLMs offline with Ollama, llama.cpp, and LM Studio",
+    "pdf_path": "pdfs/16-LOCALAI.pdf",
+    "guide_path": "guides/16-LOCALAI.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/16-LOCALAI.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/16-LOCALAI.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#LOCALAI",
+    "links": [
+      {
+        "name": "Ollama",
+        "url": "https://github.com/ollama/ollama",
+        "desc": "Docker-style CLI to pull, quantize, and serve local LLMs"
+      },
+      {
+        "name": "llama.cpp",
+        "url": "https://github.com/ggml-org/llama.cpp",
+        "desc": "Ultra-fast C/C++ GGUF inference engine"
+      },
+      {
+        "name": "LM Studio",
+        "url": "https://lmstudio.ai",
+        "desc": "Desktop app to discover, test, and serve local GGUF models"
+      }
+    ],
+    "auto_reply": "Top 3 local runners: Ollama (github.com/ollama/ollama), llama.cpp (github.com/ggml-org/llama.cpp), and LM Studio (lmstudio.ai). Full RAM-to-model sizing table inside! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/16-LOCALAI.pdf (or search #LOCALAI at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#LOCALAI)"
+  },
+  {
+    "num": "17",
+    "keyword": "SSD",
+    "category": "tech",
+    "title": "NVMe SSD Speed & Health Playbook",
+    "subtitle": "Why drives stall past 85% full (SLC cache exhaustion) and how to keep full NVMe performance",
+    "pdf_path": "pdfs/17-SSD.pdf",
+    "guide_path": "guides/17-SSD.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/17-SSD.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/17-SSD.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#SSD",
+    "links": [
+      {
+        "name": "CrystalDiskInfo",
+        "url": "https://crystalmark.info/en/software/crystaldiskinfo/",
+        "desc": "Free Windows SMART wear-level, TBW & temperature monitor"
+      },
+      {
+        "name": "WizTree",
+        "url": "https://diskanalyzer.com",
+        "desc": "Reads NTFS MFT directly to map disk hogs in ~2 seconds"
+      }
+    ],
+    "auto_reply": "Leave 15-20% free space so your SSD keeps fast SLC write caching, and verify TRIM is enabled (`fsutil behavior query DisableDeleteNotify` on Windows). | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/17-SSD.pdf (or search #SSD at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#SSD)"
+  },
+  {
+    "num": "18",
+    "keyword": "CLI",
+    "category": "tech",
+    "title": "Modern Rust CLI Stack (5x Terminal Speed)",
+    "subtitle": "Upgrade cd, grep, and history search with zoxide, ripgrep, and fzf",
+    "pdf_path": "pdfs/18-CLI.pdf",
+    "guide_path": "guides/18-CLI.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/18-CLI.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/18-CLI.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#CLI",
+    "links": [
+      {
+        "name": "fzf",
+        "url": "https://github.com/junegunn/fzf",
+        "desc": "Interactive command-line fuzzy finder"
+      },
+      {
+        "name": "ripgrep (rg)",
+        "url": "https://github.com/BurntSushi/ripgrep",
+        "desc": "Blazing-fast recursive text search powering VS Code"
+      },
+      {
+        "name": "zoxide",
+        "url": "https://github.com/ajeetdsouza/zoxide",
+        "desc": "Smarter cd command tracking your most frequent paths"
+      }
+    ],
+    "auto_reply": "The 3 terminal upgrades: fzf (github.com/junegunn/fzf), ripgrep (github.com/BurntSushi/ripgrep), and zoxide (github.com/ajeetdsouza/zoxide). Full shell config included! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/18-CLI.pdf (or search #CLI at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#CLI)"
+  },
+  {
+    "num": "19",
+    "keyword": "DNS",
+    "category": "tech",
+    "title": "Encrypted DNS (DoH/DoT) & Speed Field Guide",
+    "subtitle": "Stop ISP DNS logging and block malware domains with Quad9 (9.9.9.9) & Cloudflare (1.1.1.1)",
+    "pdf_path": "pdfs/19-DNS.pdf",
+    "guide_path": "guides/19-DNS.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/19-DNS.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/19-DNS.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#DNS",
+    "links": [
+      {
+        "name": "Quad9 (9.9.9.9)",
+        "url": "https://www.quad9.net",
+        "desc": "Swiss non-profit encrypted DNS with threat-intel blocking"
+      },
+      {
+        "name": "Cloudflare 1.1.1.1",
+        "url": "https://1.1.1.1",
+        "desc": "Fast privacy-focused public DNS resolver supporting DoH & DoT"
+      }
+    ],
+    "auto_reply": "Encrypted DNS picks: 9.9.9.9 (Quad9 — blocks malware domains) or 1.1.1.1 (Cloudflare — lowest latency). Enable DNS-over-HTTPS in your browser or router! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/19-DNS.pdf (or search #DNS at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#DNS)"
+  },
+  {
+    "num": "20",
+    "keyword": "SELFHOST",
+    "category": "tech",
+    "title": "Self-Hosted Google & Notion Alternatives",
+    "subtitle": "Take back control of photos (Immich), cloud drive (Nextcloud), and team docs (Outline)",
+    "pdf_path": "pdfs/20-SELFHOST.pdf",
+    "guide_path": "guides/20-SELFHOST.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/20-SELFHOST.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/20-SELFHOST.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#SELFHOST",
+    "links": [
+      {
+        "name": "Immich",
+        "url": "https://github.com/immich-app/immich",
+        "desc": "Self-hosted photo & video management with mobile backup"
+      },
+      {
+        "name": "Nextcloud",
+        "url": "https://github.com/nextcloud/server",
+        "desc": "Private productivity & cloud file storage platform"
+      },
+      {
+        "name": "Outline",
+        "url": "https://github.com/outline/outline",
+        "desc": "Fast, modern collaborative knowledge base"
+      }
+    ],
+    "auto_reply": "The 3 repos: Immich (github.com/immich-app/immich), Nextcloud (github.com/nextcloud/server), and Outline (github.com/outline/outline). Backup checklist inside! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/20-SELFHOST.pdf (or search #SELFHOST at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#SELFHOST)"
+  },
+  {
+    "num": "21",
+    "keyword": "QUIC",
+    "category": "tech",
+    "title": "HTTP/3 & QUIC — System Design Field Guide",
+    "subtitle": "How moving transport from TCP to UDP eliminated head-of-line blocking and mobile stalls",
+    "pdf_path": "pdfs/21-QUIC.pdf",
+    "guide_path": "guides/21-QUIC.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/21-QUIC.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/21-QUIC.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#QUIC",
+    "links": [
+      {
+        "name": "Cloudflare HTTP/3 Guide",
+        "url": "https://developers.cloudflare.com/http3/",
+        "desc": "Deep technical breakdown and testing steps for HTTP/3"
+      },
+      {
+        "name": "RFC 9000 (QUIC Spec)",
+        "url": "https://datatracker.ietf.org/doc/html/rfc9000",
+        "desc": "Official IETF QUIC transport protocol specification"
+      }
+    ],
+    "auto_reply": "HTTP/3 summary: QUIC runs over UDP with built-in TLS 1.3, independent streams (no TCP head-of-line blocking), 0-RTT reconnects, and connection migration across Wi-Fi/5G! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/21-QUIC.pdf (or search #QUIC at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#QUIC)"
+  },
+  {
+    "num": "22",
+    "keyword": "DOCKER",
+    "category": "tech",
+    "title": "Day-1 Docker Homelab Stack (Compose Ready)",
+    "subtitle": "Manage stacks (Portainer), automate HTTPS (Caddy), and get instant outage alerts (Uptime Kuma)",
+    "pdf_path": "pdfs/22-DOCKER.pdf",
+    "guide_path": "guides/22-DOCKER.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/22-DOCKER.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/22-DOCKER.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#DOCKER",
+    "links": [
+      {
+        "name": "Uptime Kuma",
+        "url": "https://github.com/louislam/uptime-kuma",
+        "desc": "Sleek self-hosted uptime monitoring dashboard"
+      },
+      {
+        "name": "Caddy",
+        "url": "https://github.com/caddyserver/caddy",
+        "desc": "Fast reverse proxy with automatic HTTPS out of the box"
+      },
+      {
+        "name": "Portainer",
+        "url": "https://github.com/portainer/portainer",
+        "desc": "Container & Compose management web interface"
+      }
+    ],
+    "auto_reply": "The 3 Day-1 repos: Uptime Kuma (github.com/louislam/uptime-kuma), Caddy (github.com/caddyserver/caddy), and Portainer (github.com/portainer/portainer). Full starter Compose attached! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/22-DOCKER.pdf (or search #DOCKER at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#DOCKER)"
+  },
+  {
+    "num": "23",
+    "keyword": "GIT",
+    "category": "tech",
+    "title": "Visual Git Internals — Plumbing Field Guide",
+    "subtitle": "How Blobs, Trees, Commits, and 41-byte branch pointers actually work inside .git",
+    "pdf_path": "pdfs/23-GIT.pdf",
+    "guide_path": "guides/23-GIT.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/23-GIT.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/23-GIT.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#GIT",
+    "links": [
+      {
+        "name": "Pro Git — Git Internals (Free Book)",
+        "url": "https://git-scm.com/book/en/v2/Git-Internals-Plumbing-and-Porcelain",
+        "desc": "Official deep dive into .git/objects, blobs, trees, and refs"
+      }
+    ],
+    "auto_reply": "Git stores snapshots (Blobs for files, Trees for folders, Commits for history + parent SHA). Run `git cat-file -p HEAD` in any repo to inspect it live! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/23-GIT.pdf (or search #GIT at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#GIT)"
+  },
+  {
+    "num": "24",
+    "keyword": "CODECLI",
+    "category": "tech",
+    "title": "Terminal AI Coding Agents — Comparison Guide",
+    "subtitle": "Claude Code vs OpenCode vs Aider — workflows, pricing control, and repo safety",
+    "pdf_path": "pdfs/24-CODECLI.pdf",
+    "guide_path": "guides/24-CODECLI.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/24-CODECLI.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/24-CODECLI.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#CODECLI",
+    "links": [
+      {
+        "name": "Claude Code Docs",
+        "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+        "desc": "Anthropic's official agentic coding CLI with MCP & hooks"
+      },
+      {
+        "name": "OpenCode",
+        "url": "https://github.com/anomalyco/opencode",
+        "desc": "Open-source terminal coding agent supporting any provider"
+      },
+      {
+        "name": "Aider",
+        "url": "https://github.com/Aider-AI/aider",
+        "desc": "Open-source AI pair programmer with built-in repo map & git commits"
+      }
+    ],
+    "auto_reply": "Terminal coding trio: Claude Code (docs.anthropic.com), OpenCode (github.com/anomalyco/opencode), and Aider (github.com/Aider-AI/aider). Comparison & commands inside! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/24-CODECLI.pdf (or search #CODECLI at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#CODECLI)"
+  },
+  {
+    "num": "25",
+    "keyword": "RAM",
+    "category": "tech",
+    "title": "Dual-Channel RAM & XMP/EXPO Tuning Guide",
+    "subtitle": "Stop losing up to 50% memory bandwidth from single-stick layouts and default JEDEC speeds",
+    "pdf_path": "pdfs/25-RAM.pdf",
+    "guide_path": "guides/25-RAM.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/25-RAM.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/25-RAM.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#RAM",
+    "links": [
+      {
+        "name": "CPU-Z (Free Diagnostics)",
+        "url": "https://www.cpuid.com/softwares/cpu-z.html",
+        "desc": "Check the 'Memory' tab: verify Channel # = Dual (2x 64-bit) and DRAM Frequency"
+      }
+    ],
+    "auto_reply": "Check RAM speed & channel count in 5 seconds: Windows (`Get-CimInstance Win32_PhysicalMemory`), Linux (`sudo dmidecode -t memory`), or CPU-Z Memory tab! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/25-RAM.pdf (or search #RAM at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#RAM)"
+  },
+  {
+    "num": "26",
+    "keyword": "MONITOR",
+    "category": "tech",
+    "title": "Pro System Diagnostics & Malware Hunt Guide",
+    "subtitle": "Replace basic Task Manager with btop, Process Explorer (VirusTotal), and Autoruns",
+    "pdf_path": "pdfs/26-MONITOR.pdf",
+    "guide_path": "guides/26-MONITOR.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/26-MONITOR.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/26-MONITOR.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#MONITOR",
+    "links": [
+      {
+        "name": "btop",
+        "url": "https://github.com/aristocratos/btop",
+        "desc": "Sleek terminal resource monitor for Linux, macOS, and Windows"
+      },
+      {
+        "name": "Process Explorer",
+        "url": "https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer",
+        "desc": "Official Microsoft Sysinternals advanced process inspector"
+      },
+      {
+        "name": "Sysinternals Autoruns",
+        "url": "https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns",
+        "desc": "Most comprehensive Windows startup & persistence viewer"
+      }
+    ],
+    "auto_reply": "Pro diagnostics trio: btop (github.com/aristocratos/btop), Process Explorer & Autoruns from Microsoft Sysinternals (learn.microsoft.com/sysinternals). | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/26-MONITOR.pdf (or search #MONITOR at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#MONITOR)"
+  },
+  {
+    "num": "27",
+    "keyword": "MCP",
+    "category": "tech",
+    "title": "MCP (Model Context Protocol) — Builder Field Guide",
+    "subtitle": "Connect AI clients to local files, Postgres, and GitHub with one open standard",
+    "pdf_path": "pdfs/27-MCP.pdf",
+    "guide_path": "guides/27-MCP.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/27-MCP.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/27-MCP.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#MCP",
+    "links": [
+      {
+        "name": "Model Context Protocol Official",
+        "url": "https://modelcontextprotocol.io",
+        "desc": "Architecture, SDKs (Python/TS) & client compatibility list"
+      },
+      {
+        "name": "Official MCP Reference Servers",
+        "url": "https://github.com/modelcontextprotocol/servers",
+        "desc": "Official open-source reference & community MCP servers"
+      }
+    ],
+    "auto_reply": "Official MCP hub & reference servers: modelcontextprotocol.io and github.com/modelcontextprotocol/servers. Start with filesystem, github, and postgres (read-only)! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/27-MCP.pdf (or search #MCP at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#MCP)"
+  },
+  {
+    "num": "28",
+    "keyword": "LINUX",
+    "category": "tech",
+    "title": "Revive Any Old Laptop — Ventoy Multi-ISO Guide",
+    "subtitle": "Live-test Linux Mint, Pop!_OS, and Fedora from ONE USB stick in 10 minutes",
+    "pdf_path": "pdfs/28-LINUX.pdf",
+    "guide_path": "guides/28-LINUX.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/28-LINUX.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/28-LINUX.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#LINUX",
+    "links": [
+      {
+        "name": "Ventoy",
+        "url": "https://github.com/ventoy/Ventoy",
+        "desc": "Create one multiboot USB—just copy `.iso` files straight onto the drive"
+      },
+      {
+        "name": "Linux Mint",
+        "url": "https://linuxmint.com",
+        "desc": "Beginner-friendly, fast, Windows-familiar Linux distro"
+      },
+      {
+        "name": "Pop!_OS",
+        "url": "https://pop.system76.com",
+        "desc": "System76 distro with great GPU & developer ergonomics"
+      },
+      {
+        "name": "Fedora Workstation",
+        "url": "https://fedoraproject.org",
+        "desc": "Modern, clean upstream Linux desktop"
+      }
+    ],
+    "auto_reply": "Download Ventoy (github.com/ventoy/Ventoy) to put Linux Mint (linuxmint.com), Pop!_OS (pop.system76.com), and Fedora (fedoraproject.org) on ONE USB stick and live-test all 3! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/28-LINUX.pdf (or search #LINUX at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#LINUX)"
+  },
+  {
+    "num": "29",
+    "keyword": "WASM",
+    "category": "tech",
+    "title": "WebAssembly (Wasm) — Architecture & Demo Guide",
+    "subtitle": "How C++, Rust, FFmpeg, and DuckDB execute near-natively inside sandboxed browser tabs",
+    "pdf_path": "pdfs/29-WASM.pdf",
+    "guide_path": "guides/29-WASM.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/29-WASM.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/29-WASM.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#WASM",
+    "links": [
+      {
+        "name": "FFmpeg.wasm",
+        "url": "https://github.com/ffmpegwasm/ffmpeg.wasm",
+        "desc": "FFmpeg compiled to WebAssembly for client-side browser media apps"
+      },
+      {
+        "name": "DuckDB-Wasm",
+        "url": "https://github.com/duckdb/duckdb-wasm",
+        "desc": "Analytical SQL database running natively in browser tabs"
+      },
+      {
+        "name": "WebAssembly.org",
+        "url": "https://webassembly.org",
+        "desc": "Official WebAssembly & WASI specifications"
+      }
+    ],
+    "auto_reply": "Check out FFmpeg.wasm (github.com/ffmpegwasm/ffmpeg.wasm), DuckDB-Wasm (github.com/duckdb/duckdb-wasm), and SQLite Wasm (sqlite.org/wasm) — heavy apps running 100% locally in browser! | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/29-WASM.pdf (or search #WASM at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#WASM)"
+  },
+  {
+    "num": "30",
+    "keyword": "AUTOMATE",
+    "category": "tech",
+    "title": "Top 3 Self-Hosted Automation Platforms",
+    "subtitle": "Replace expensive Zapier per-task bills with n8n, Windmill, and Activepieces",
+    "pdf_path": "pdfs/30-AUTOMATE.pdf",
+    "guide_path": "guides/30-AUTOMATE.md",
+    "pdf_raw_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/30-AUTOMATE.pdf",
+    "guide_github_url": "https://github.com/Dawiddym-cyber/LucyS4nti-Guides/blob/main/guides/30-AUTOMATE.md",
+    "pages_url": "https://dawiddym-cyber.github.io/LucyS4nti-Guides/#AUTOMATE",
+    "links": [
+      {
+        "name": "n8n",
+        "url": "https://github.com/n8n-io/n8n",
+        "desc": "Visual workflow automation with custom code & AI agent nodes"
+      },
+      {
+        "name": "Windmill",
+        "url": "https://github.com/windmill-labs/windmill",
+        "desc": "Developer platform turning scripts into workflows & internal dashboards"
+      },
+      {
+        "name": "Activepieces",
+        "url": "https://github.com/activepieces/activepieces",
+        "desc": "Clean open-source MIT no-code automation builder"
+      }
+    ],
+    "auto_reply": "The 3 open-source automation repos: n8n (github.com/n8n-io/n8n), Windmill (github.com/windmill-labs/windmill), and Activepieces (github.com/activepieces/activepieces). | Full 2-page PDF: https://github.com/Dawiddym-cyber/LucyS4nti-Guides/raw/main/pdfs/30-AUTOMATE.pdf (or search #AUTOMATE at https://dawiddym-cyber.github.io/LucyS4nti-Guides/#AUTOMATE)"
+  }
+]
